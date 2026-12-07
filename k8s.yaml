@@ -40,7 +40,7 @@ spec:
     spec:
       containers:
       - name: app
-        image: yejunjeong/order-multiagent:7209e0da846c3dc8c9ea29d01c612072e90d1dda
+        image: yejunjeong/order-multiagent:12d2e060b5e753bebedce0aaf8e44d3805ca5f59
         imagePullPolicy: Always
 
         ports:
